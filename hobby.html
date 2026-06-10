@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interest</title>
+
+<style>
+    html, body{
+        height:100%;
+        margin:0;
+    }
+
+    body{
+        font-family: Arial, sans-serif;
+        background-image: url("pinkflower.jpeg");
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        display:flex;
+        flex-direction:column;
+    }
+
+    header{
+        background:#f47eab;
+        color:black;
+        padding:10px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    nav{
+        display:flex;
+        gap:20px;
+    }
+
+    nav a{
+        text-decoration:none;
+        color:white;
+        font-weight:bold;
+    }
+
+    nav a:hover{
+        color:#FF6B87;
+    }
+
+.dropdown{
+         position: relative;
+         display: inline-block;
+}
+
+.dropdown-content{
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 150px;
+            box-shadow: 0px 5px 10px rgba(0,0,0,0.2);
+            z-index: 1;
+}
+
+.dropdown-content a{
+            display: block;
+            padding: 10px;
+            color: #800020;
+            text-decoration: none;
+            text-align: left;
+}
+
+.dropdown-content a:hover{
+            background-color: #f2bdcd;
+}
+
+.dropdown:hover .dropdown-content{
+            display: block;
+}
+    .content{
+        flex:1; 
+        padding:30px;
+    }
+
+    .cafe-section{
+        display:flex;
+        align-items:center;
+        gap:30px;
+        background:rgba(255,255,255,0.8);
+        padding:20px;
+        border-radius:10px;
+    }
+
+    .cafe-text{
+        flex:1;
+        text-align:justify;
+    }
+
+    .cafe-images{
+        display:flex;
+        gap:10px;
+    }
+
+    .cafe-images img{
+        width:200px;
+        height:300px;
+        border-radius:10px;
+        object-fit:cover;
+    }
+
+    footer{
+        background:#ffcad4;
+        color:#426644;
+        text-align:center;
+        padding:10px;
+        margin-top:auto;     }
+
+    @media screen and (max-width:768px){
+        .cafe-section{
+            flex-direction:column;
+        }
+
+        .cafe-images{
+            flex-direction:column;
+            align-items:center;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1></h1>
+
+    <nav>
+        <a href="index.html">HOME</a> |
+        <a href="b.html">ABOUT ME</a> |
+        <a href="hobby.html">INTEREST</a> |
+        <a href="contact.html">CONTACT</a> |
+	<a href="fam.html">FAMILY</a> |
+
+
+<div class="dropdown">
+            <a href="#">EDUCATION</a>
+
+            <div class="dropdown-content">
+                <a href="recently.html">Recently</a>
+                <a href="current.html">Current</a>
+		<a href="sectable.html">Schedule</a>
+            </div>
+</nav>
+
+
+</header>
+
+<div class="content">
+
+    <div class="cafe-section">
+
+        <div class="cafe-text">
+            <h2>CAFE HUNTING LOVER</h2>
+
+ <p>
+I'm a big fan of café hunting and trying out new places whenever I have the chance. I love exploring cafés with <br>unique concepts, cozy atmospheres, and great food. Western cuisine is my favorite because I enjoy a variety <br> of dishes, from pasta and burgers to steaks and brunch options. When it comes to drinks, my go-to choices are matcha latte and chocolate latte, as I love their rich and comforting flavors. For me, visiting cafés is not just  about the food and drinks—it's also about discovering new experiences, enjoying the ambiance, and spending quality time while exploring different hidden gems.
+</p>
+        </div>
+
+        <div class="cafe-images">
+            <img src="chageee.jpeg" alt="Chagee">
+            <img src="cbtl.jpeg" alt="Coffee Bean">
+            <img src="kl.jpeg" alt="Cafe">
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>
+        © 2026 ANIS AMALIN BINTI AZMI | Best viewed in Chrome |
+        Last updated JUNE 2026
+    </p>
+</footer>
+
+</body>
+</html>

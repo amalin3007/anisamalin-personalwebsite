@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+        *{
+          margin:0;
+          padding:0;
+          box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-image: url("ribbon.jpeg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+nav{
+   background-color: #de5d83;
+   padding: 15px;
+   text-align: center;
+}
+
+nav a{
+     color: white;
+     text-decoration: none;
+     margin: 15px;
+     font-weight: bold;
+}
+
+nav a:hover{
+           color: #ffe5ec;
+}
+
+        
+.dropdown{
+         position: relative;
+         display: inline-block;
+}
+
+.dropdown-content{
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 150px;
+            box-shadow: 0px 5px 10px rgba(0,0,0,0.2);
+            z-index: 1;
+}
+
+.dropdown-content a{
+            display: block;
+            padding: 10px;
+            color: #800020;
+            text-decoration: none;
+            text-align: left;
+}
+
+.dropdown-content a:hover{
+            background-color: #f2bdcd;
+}
+
+.dropdown:hover .dropdown-content{
+            display: block;
+}
+
+main{
+    flex: 1;
+    text-align: center;
+}
+
+.profile-img{
+            width: 300px;
+	    height: 200px;
+	    border-radius: 10px;
+	    margin-top : 30px;
+	    margin-bottom: 20px;
+}
+
+ h1{
+   font-family: 'Pacifico', cursive;
+   font-size: 50px;
+   color: #800020;
+   margin-bottom: 30px;
+}
+
+.button-group{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+}
+
+.btn{
+     width: 220px;
+     height: 60px;
+     line-height: 60px;
+     text-decoration: none;
+     font-weight: bold;
+     font-size: 18px;
+     border-radius: 12px;
+}
+
+.join{
+     background-color: white;
+     color: #ff7da5;
+}
+
+.try{
+    background-color: #333;
+    color: white;
+}
+
+.insta{
+      background-color: white;
+      color: #ff7da5;
+}
+
+.btn:hover{
+opacity: 0.8;
+}
+      
+footer{
+       background-color: #ffcad4;
+       color: #426644;
+       text-align: center;
+       padding: 20px;
+}
+  
+  </style>
+</head>
+
+<body>
+
+<nav>
+        <a href="b.html">ABOUT ME</a> |
+        <a href="fam.html">FAMILY</a> |
+        <a href="hobby.html">INTEREST</a> |
+        <a href="contact.html">CONTACT</a> |
+
+        <div class="dropdown">
+            <a href="#">EDUCATION</a>
+
+            <div class="dropdown-content">
+                <a href="recently.html">Recently</a>
+                <a href="current.html">Current</a>
+		<a href="sectable.html">Schedule</a>
+            </div>
+        </div>
+</nav>
+
+<main>
+
+        <img src="lyn.jpeg" alt="Profile Picture" class="profile-img">
+
+        <h1>WELCOME TO MY PERSONAL WEBSITE!</h1>
+
+        <div class="button-group">
+
+            <a href="mailto:aamalin90@gmail.com" class="btn join">
+                APPROACH ME
+            </a>
+
+            <a href="https://www.tiktok.com/@stfwkup"
+               target="_blank"
+               class="btn try">
+                HIT ME UP
+            </a>
+
+            <a href="https://www.instagram.com/amalinazmi._"
+               target="_blank"
+               class="btn insta">
+                DM ME
+            </a>
+
+        </div>
+
+</main>
+<footer>
+        <p>
+            © 2026 ANIS AMALIN BINTI AZMI |
+            Best Viewed in Chrome |
+            For IML470 Asssignment Purpose Only
+        </p>
+    </footer>
+
+</body>
+</html>
